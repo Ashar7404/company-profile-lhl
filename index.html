@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pabrik Pakan LHL — Company Profile &amp; Produk Pakan Ternak</title>
+  <title>Pabrik Pakan LHL — Company Profile &amp; Katalog Produk Pakan Ternak</title>
+  <meta name="description" content="Pabrik Pakan LHL (Bontang & Wilayah Kalimantan) memproduksi pakan ternak unggas, itik, ikan, konsentrat ruminansia, pakan custom kemitraan, serta bahan/imbuhan pakan terstandar." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
@@ -13,25 +14,33 @@
 <body class="bg-slate-50 text-slate-800 antialiased">
 
   <!-- HEADER / NAVBAR -->
-  <header class="bg-slate-900 text-white sticky top-0 z-30 shadow">
+  <header class="bg-slate-900 text-white sticky top-0 z-30 shadow-md border-b border-white/10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center font-extrabold text-sm">LHL</div>
-        <div>
-          <span id="cfg-brand" class="font-extrabold text-base tracking-tight block">Pabrik Pakan LHL</span>
-          <span class="text-[11px] text-emerald-300">Pakan Berkualitas &amp; Terukur untuk Peternak</span>
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center font-extrabold text-sm shrink-0 shadow">LHL</div>
+        <div class="min-w-0">
+          <span class="font-extrabold text-base tracking-tight block truncate">Pabrik Pakan LHL</span>
+          <span class="text-[11px] text-emerald-300 block truncate">Bontang &amp; Wilayah Kalimantan</span>
         </div>
-      </div>
+      </a>
+
       <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
         <a href="#profil" class="hover:text-white transition">Profil Pabrik</a>
-        <a href="#produk" class="hover:text-white transition">Produk Pakan</a>
+        <a href="#produk" class="hover:text-white transition">Katalog Produk</a>
         <a href="#keunggulan" class="hover:text-white transition">Keunggulan</a>
-        <a href="#kontak" class="hover:text-white transition">Kontak &amp; Mitra</a>
+        <a href="#kontak" class="hover:text-white transition">Kontak &amp; Kemitraan</a>
       </nav>
-      <a id="cfg-wa-top" href="https://wa.me/6281234567890" target="_blank" rel="noopener"
-        class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition">
-        Pesan via WhatsApp
-      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://erp.pabrikpakanlhl.com" target="_blank" rel="noopener"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-slate-200 hover:text-white text-xs font-semibold transition">
+          Portal Tim
+        </a>
+        <a id="cfg-wa-top" href="https://wa.me/6281241648327" target="_blank" rel="noopener"
+          class="px-3.5 sm:px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow">
+          Pesan via WhatsApp
+        </a>
+      </div>
     </div>
   </header>
 
@@ -39,39 +48,42 @@
   <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-950 text-white py-16 sm:py-24 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
       <div class="lg:col-span-8 space-y-5">
-        <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">
-          Pabrik Pakan Ternak Terstandar
-        </span>
+        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">
+          <span>Pabrik Pakan Ternak Terstandar</span>
+          <span class="opacity-50">&bull;</span>
+          <span>Bontang &amp; Wilayah Kalimantan</span>
+        </div>
         <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">
-          Nutrisi Pakan Presisi untuk Produktivitas Kandang Maksimal
+          Nutrisi Pakan Presisi untuk Produktivitas Kandang &amp; Budidaya Maksimal
         </h1>
-        <p id="cfg-hero-desc" class="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-          Pabrik Pakan LHL memproduksi pakan ternak dengan formulasi nutrisi terukur, pengawasan mutu (QC) ketat, serta layanan distribusi yang tepat waktu bagi peternak, agen, dan mitra kemitraan.
+        <p class="text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+          Pabrik Pakan LHL memproduksi pakan unggas petelur, konsentrat mandiri, pakan itik, pakan ikan, konsentrat ruminansia, hingga formulasi pakan custom kemitraan dengan pengawasan mutu (QC) ketat untuk wilayah Bontang dan seluruh Kalimantan.
         </p>
         <div class="flex flex-wrap gap-3 pt-2">
-          <a href="#produk" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold transition">
+          <a href="#produk" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold transition shadow-lg">
             Lihat Katalog Produk
           </a>
-          <a id="cfg-wa-hero" href="https://wa.me/6281234567890" target="_blank" rel="noopener"
-            class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold transition">
+          <a id="cfg-wa-hero" href="https://wa.me/6281241648327" target="_blank" rel="noopener"
+            class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-white text-xs sm:text-sm font-bold transition">
             Konsultasi &amp; Kemitraan
           </a>
         </div>
       </div>
+
       <div class="lg:col-span-4 bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
         <h2 class="font-bold text-sm text-emerald-300 uppercase tracking-wider">Standar Operasional</h2>
         <div class="space-y-3 text-xs text-slate-200">
           <div class="border-b border-white/10 pb-2.5">
             <div class="font-bold text-white">Formulasi &amp; Kualitas Terkontrol</div>
-            <div class="text-slate-400 mt-0.5">Penimbangan bahan baku presisi dan verifikasi mutu tiap batch.</div>
+            <div class="text-slate-400 mt-0.5">Penimbangan bahan baku presisi dan verifikasi mutu tiap batch produksi.</div>
           </div>
           <div class="border-b border-white/10 pb-2.5">
-            <div class="font-bold text-white">Kemasan Sak Siap Distribusi</div>
-            <div class="text-slate-400 mt-0.5">Tersedia pilihan skema pembelian gudang, agen, distributor, dan eceran.</div>
+            <div class="font-bold text-white">Jangkauan Bontang &amp; Kalimantan</div>
+            <div class="text-slate-400 mt-0.5">Melayani pengiriman langsung ke peternak, kelompok tani, agen, dan mitra distributor.</div>
           </div>
           <div>
-            <div class="font-bold text-white">Dukungan Peternak &amp; Mitra</div>
-            <div class="text-slate-400 mt-0.5">Pendampingan kebutuhan pakan sesuai fase dan skala ternak.</div>
+            <div class="font-bold text-white">Solusi Pakan Lengkap &amp; Custom</div>
+            <div class="text-slate-400 mt-0.5">Tersedia pakan jadi, konsentrat, pakan custom spesifikasi khusus, hingga bahan &amp; imbuhan pakan.</div>
           </div>
         </div>
       </div>
@@ -80,16 +92,17 @@
 
   <!-- PROFIL PABRIK -->
   <section id="profil" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
       <div class="lg:col-span-7 space-y-4">
         <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Tentang Perusahaan</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Komitmen Mutu Pakan untuk Kemajuan Peternakan</h2>
-        <p id="cfg-about" class="text-sm text-slate-600 leading-relaxed">
-          Pabrik Pakan LHL hadir untuk menyediakan pakan ternak yang konsisten kualitasnya, transparan dalam takaran dan pelayanan, serta membantu peternak menjaga efisiensi biaya pakan di kandang.
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Komitmen Mutu Pakan untuk Kemajuan Peternak &amp; Pembudidaya Kalimantan</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Pabrik Pakan LHL hadir memperkuat kemandirian pasokan pakan berkualitas di Kalimantan. Kami merancang ransum dengan keseimbangan nutrisi terukur, pengawasan bahan baku ketat, serta pelayanan yang transparan agar peternak dan mitra usaha memperoleh efisiensi biaya pakan dan hasil panen optimal.
         </p>
-        <p id="cfg-location" class="text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-3.5">
-          Wilayah Operasional Pabrik: Sesuaikan alamat pabrik &amp; wilayah layanan Anda di bagian konfigurasi halaman ini.
-        </p>
+        <div class="text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-1">
+          <div class="text-emerald-700 font-bold uppercase tracking-wider text-[11px]">Alamat &amp; Wilayah Layanan Pabrik</div>
+          <div>Bontang &amp; Wilayah Kalimantan (Melayani pengiriman lokal Bontang maupun distribusi antar-kabupaten/kota se-Kalimantan).</div>
+        </div>
       </div>
       <div class="lg:col-span-5 grid grid-cols-2 gap-4 text-center">
         <div class="bg-emerald-50 border border-emerald-100 rounded-2xl p-5">
@@ -101,28 +114,38 @@
           <div class="text-xs font-semibold text-slate-700 mt-1">Pemeriksaan Mutu Rutin</div>
         </div>
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
-          <div class="text-2xl font-extrabold text-slate-900">Fleksibel</div>
-          <div class="text-xs font-semibold text-slate-700 mt-1">Mitra, Agen &amp; Peternak</div>
+          <div class="text-2xl font-extrabold text-slate-900">Multi-Lini</div>
+          <div class="text-xs font-semibold text-slate-700 mt-1">Unggas, Itik, Ikan &amp; Ruminansia</div>
         </div>
         <div class="bg-emerald-50 border border-emerald-100 rounded-2xl p-5">
-          <div class="text-2xl font-extrabold text-emerald-700">Responsif</div>
-          <div class="text-xs font-semibold text-slate-700 mt-1">Layanan Order &amp; Kirim</div>
+          <div class="text-2xl font-extrabold text-emerald-700">Kalimantan</div>
+          <div class="text-xs font-semibold text-slate-700 mt-1">Basis Produksi di Bontang</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- KATALOG PRODUK PAKAN -->
-  <section id="produk" class="py-12 px-4 sm:px-6 max-w-6xl mx-auto space-y-6">
+  <section id="produk" class="py-10 px-4 sm:px-6 max-w-6xl mx-auto space-y-10">
     <div class="flex flex-wrap items-end justify-between gap-4">
       <div>
-        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Katalog Produk</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Produk Pakan Pabrik LHL</h2>
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Katalog Publik</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Produk Pakan Unggulan Pabrik LHL</h2>
       </div>
-      <p class="text-xs text-slate-500">Hubungi tim pemasaran untuk info ketersediaan stok &amp; harga terbaru per sak.</p>
+      <p class="text-xs text-slate-500">Hubungi tim pemasaran untuk informasi ketersediaan stok, jadwal kirim, dan penawaran kemitraan.</p>
     </div>
 
-    <div id="product-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    <!-- PRODUK UTAMA -->
+    <div id="product-grid-primary" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+    <!-- LINI PAKAN LAIN & BAHAN / IMBUHAN -->
+    <div class="pt-4 space-y-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Lini Produk Lain &amp; Dukungan Bahan Baku</span>
+        <h3 class="text-xl font-extrabold text-slate-900 mt-0.5">Pakan Komoditas Lain serta Bahan &amp; Imbuhan Pakan</h3>
+      </div>
+      <div id="product-grid-other" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
   </section>
 
   <!-- KEUNGGULAN -->
@@ -134,16 +157,16 @@
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs">
         <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
-          <div class="font-extrabold text-sm text-emerald-300">Kualitas Konsisten</div>
-          <p class="text-slate-300 leading-relaxed">Setiap batch produksi dipantau formulasi dan kualitasnya agar performa ternak tetap terjaga.</p>
+          <div class="font-extrabold text-sm text-emerald-300">Kualitas Konsisten &amp; Terstandar</div>
+          <p class="text-slate-300 leading-relaxed">Setiap batch produksi diawasi komposisi dan mutunya untuk menjaga performa produksi telur, pertumbuhan bobot, dan kesehatan ternak.</p>
         </div>
         <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
-          <div class="font-extrabold text-sm text-emerald-300">Kerjasama Kemitraan Terbuka</div>
-          <p class="text-slate-300 leading-relaxed">Mendukung kebutuhan peternak mandiri, kelompok tani, agen, maupun distributor wilayah.</p>
+          <div class="font-extrabold text-sm text-emerald-300">Kemitraan &amp; Pakan Custom</div>
+          <p class="text-slate-300 leading-relaxed">Melayani kebutuhan peternak mandiri, kelompok ternak/budidaya, agen, distributor wilayah, serta pembuatan pakan custom sesuai target kandang.</p>
         </div>
         <div class="bg-white/5 border border-white/10 rounded-2xl p-5 space-y-2">
-          <div class="font-extrabold text-sm text-emerald-300">Pemesanan Mudah &amp; Cepat</div>
-          <p class="text-slate-300 leading-relaxed">Koordinasi pemesanan dan jadwal pengiriman dapat dilakukan langsung melalui kontak resmi kami.</p>
+          <div class="font-extrabold text-sm text-emerald-300">Distribusi Cepat Wilayah Kalimantan</div>
+          <p class="text-slate-300 leading-relaxed">Berbasis di Bontang dengan koordinasi pemesanan langsung melalui tim pemasaran resmi untuk memastikan suplai pakan tetap lancar.</p>
         </div>
       </div>
     </div>
@@ -151,70 +174,110 @@
 
   <!-- KONTAK & MITRA -->
   <section id="kontak" class="py-14 px-4 sm:px-6 max-w-6xl mx-auto">
-    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+    <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-sm">
       <div class="space-y-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Hubungi Kami</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Kontak Resmi Pemasaran &amp; Kemitraan</span>
         <h2 class="text-2xl font-extrabold text-slate-900">Siap Bermitra &amp; Order Pakan?</h2>
-        <p id="cfg-contact-info" class="text-sm text-slate-600">WhatsApp: 0812-3456-7890 • Email: info@pabrikpakanlhl.com</p>
+        <p class="text-sm text-slate-600">
+          Hubungi tim pemasaran &amp; kemitraan kami untuk konsultasi kebutuhan pakan, pemesanan partai/eceran, maupun kerjasama keagenan di wilayah Kalimantan.
+        </p>
+        <div class="pt-1 flex flex-wrap gap-x-6 gap-y-1 text-xs font-semibold text-slate-700">
+          <span>WhatsApp 1: <strong class="text-emerald-700">0812-4164-8327</strong></span>
+          <span>WhatsApp 2: <strong class="text-emerald-700">0815-7254-3769</strong></span>
+          <span>Email: <strong>info@pabrikpakanlhl.com</strong></span>
+        </div>
       </div>
-      <a id="cfg-wa-cta" href="https://wa.me/6281234567890" target="_blank" rel="noopener"
-        class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold transition shrink-0">
-        Chat WhatsApp Sekarang
-      </a>
+      <div class="flex flex-wrap gap-3 shrink-0">
+        <a id="cfg-wa-cta1" href="https://wa.me/6281241648327" target="_blank" rel="noopener"
+          class="px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold transition shadow">
+          Chat WA 0812-4164-8327
+        </a>
+        <a id="cfg-wa-cta2" href="https://wa.me/6281572543769" target="_blank" rel="noopener"
+          class="px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold transition">
+          Chat WA 0815-7254-3769
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="bg-slate-900 text-slate-400 py-6 px-4 text-center text-xs border-t border-slate-800">
-    <div id="cfg-footer">© <span id="yr"></span> Pabrik Pakan LHL • pabrikpakanlhl.com</div>
+  <footer class="bg-slate-900 text-slate-400 py-8 px-4 sm:px-6 text-xs border-t border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <div class="text-slate-200 font-semibold">&copy; <span id="yr"></span> Pabrik Pakan LHL &bull; Bontang &amp; Wilayah Kalimantan</div>
+        <div class="text-[11px] text-slate-500 mt-0.5">pabrikpakanlhl.com &bull; Kontak Pemasaran: 0812-4164-8327 / 0815-7254-3769</div>
+      </div>
+      <a href="https://erp.pabrikpakanlhl.com" target="_blank" rel="noopener"
+        class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-slate-300 hover:text-white font-semibold transition">
+        Portal Tim &rarr;
+      </a>
+    </div>
   </footer>
 
   <script>
-    // Ubah data profil & produk di bawah ini sesuai informasi asli pabrik Anda
-    const PROFILE_DATA = {
-      brandName: 'Pabrik Pakan LHL',
-      whatsappNumber: '6281234567890', // Ganti dengan nomor WA pabrik (awali dengan 62, tanpa + atau spasi)
-      contactText: 'WhatsApp: 0812-3456-7890 • Email: info@pabrikpakanlhl.com',
-      locationText: 'Lokasi & Wilayah Layanan: Sesuaikan alamat pabrik dan kabupaten/kota layanan Anda.',
-      heroDesc: 'Pabrik Pakan LHL memproduksi pakan ternak dengan formulasi nutrisi terukur, pengawasan mutu (QC) ketat, serta layanan distribusi yang tepat waktu bagi peternak, agen, dan mitra kemitraan.',
-      aboutText: 'Pabrik Pakan LHL hadir untuk menyediakan pakan ternak yang konsisten kualitasnya, transparan dalam takaran dan pelayanan, serta membantu peternak menjaga efisiensi biaya pakan di kandang.',
-      products: [
-        {
-          badge: 'Unggulan',
-          name: 'Pakan Layer / Petelur',
-          spec: 'Kemasan 50 kg / Sak',
-          desc: 'Diformulasikan untuk mendukung produksi telur yang stabil, kualitas kerabang baik, dan efisiensi pakan di masa produksi.'
-        },
-        {
-          badge: 'Nutrisi Terukur',
-          name: 'Pakan Konsentrat / Campuran',
-          spec: 'Kemasan 50 kg / Sak',
-          desc: 'Membantu pencampuran ransum pakan kandang dengan komposisi seimbang sesuai kebutuhan fase pemeliharaan.'
-        },
-        {
-          badge: 'Kemitraan & Agen',
-          name: 'Pakan Pertumbuhan / Pedaging',
-          spec: 'Kemasan 50 kg / Sak',
-          desc: 'Mendukung pertumbuhan bobot badan ternak secara optimal dengan pengawasan mutu bahan dan proses produksi.'
-        }
-      ]
-    };
+    const WA_PRIMARY = '6281241648327';
+    const WA_SECONDARY = '6281572543769';
+    const waUrl = (msg, num = WA_PRIMARY) => `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+
+    const PRIMARY_PRODUCTS = [
+      {
+        badge: 'Performa Puncak',
+        name: 'LHL Layer Super Puncak',
+        spec: 'Kemasan 50 kg / Sak',
+        desc: 'Pakan lengkap ayam ras petelur fase produksi puncak untuk mempertahankan persentase bertelur tinggi, bobot telur seragam, dan kualitas kerabang optimal.'
+      },
+      {
+        badge: 'Standar SNI',
+        name: 'LHL Layer Zona Emas SNI',
+        spec: 'Kemasan 50 kg / Sak',
+        desc: 'Pakan ayam petelur berstandar nutrisi SNI yang dirancang seimbang untuk efisiensi konversi pakan (FCR) dan stabilitas produksi sepanjang masa layer.'
+      },
+      {
+        badge: 'Self-Mixing',
+        name: 'LHL Konsentrat Mandiri',
+        spec: 'Kemasan 50 kg / Sak',
+        desc: 'Konsentrat protein, asam amino, mineral, dan premix lengkap untuk peternak yang melakukan pencampuran mandiri (self-mixing) bersama jagung dan dedak lokal.'
+      },
+      {
+        badge: 'Kemitraan & Custom',
+        name: 'Pakan Custom / Kemitraan',
+        spec: 'Sesuai Spesifikasi & Skala Order',
+        desc: 'Layanan produksi pakan dengan spesifikasi nutrisi khusus (tolong-giling / custom formula) bagi mitra peternakan skala menengah-besar, kelompok tani, dan agen wilayah.'
+      }
+    ];
+
+    const OTHER_PRODUCTS = [
+      {
+        tag: 'Unggas Air',
+        name: 'Pakan Itik',
+        desc: 'Formulasi pakan itik petelur maupun pedaging untuk mendukung produksi telur konsisten dan pertumbuhan bobot optimal.'
+      },
+      {
+        tag: 'Akuakultur',
+        name: 'Pakan Ikan',
+        desc: 'Pakan budidaya ikan air tawar dengan nutrisi terukur untuk mendukung pertumbuhan cepat dan efisiensi pakan kolam.'
+      },
+      {
+        tag: 'Ternak Potong & Perah',
+        name: 'Konsentrat Ruminansia',
+        desc: 'Konsentrat penguat ransum sapi potong, sapi perah, kambing, dan domba guna meningkatkan pertambahan bobot harian.'
+      },
+      {
+        tag: 'Bahan & Premix',
+        name: 'Bahan & Imbuhan Pakan',
+        desc: 'Penyediaan bahan baku sumber energi, sumber protein, mineral, asam amino, premix, serta imbuhan pakan (feed additive).'
+      }
+    ];
 
     document.getElementById('yr').textContent = new Date().getFullYear();
-    document.getElementById('cfg-brand').textContent = PROFILE_DATA.brandName;
-    document.getElementById('cfg-hero-desc').textContent = PROFILE_DATA.heroDesc;
-    document.getElementById('cfg-about').textContent = PROFILE_DATA.aboutText;
-    document.getElementById('cfg-location').textContent = PROFILE_DATA.locationText;
-    document.getElementById('cfg-contact-info').textContent = PROFILE_DATA.contactText;
-    document.getElementById('cfg-footer').innerHTML = `&copy; ${new Date().getFullYear()} ${PROFILE_DATA.brandName} &bull; pabrikpakanlhl.com`;
 
-    const waUrl = (msg) => `https://wa.me/${PROFILE_DATA.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-    document.getElementById('cfg-wa-top').href = waUrl('Halo Pabrik Pakan LHL, saya ingin bertanya mengenai info pakan dan pemesanan.');
-    document.getElementById('cfg-wa-hero').href = waUrl('Halo Pabrik Pakan LHL, saya ingin berdiskusi terkait peluang kemitraan / keagenan pakan.');
-    document.getElementById('cfg-wa-cta').href = waUrl('Halo Pabrik Pakan LHL, saya ingin memesan pakan ternak.');
+    document.getElementById('cfg-wa-top').href = waUrl('Halo Pabrik Pakan LHL, saya ingin menanyakan info produk pakan dan pemesanan.');
+    document.getElementById('cfg-wa-hero').href = waUrl('Halo Pabrik Pakan LHL, saya ingin berkonsultasi mengenai kemitraan / pakan custom.');
+    document.getElementById('cfg-wa-cta1').href = waUrl('Halo Pabrik Pakan LHL, saya ingin memesan pakan ternak.', WA_PRIMARY);
+    document.getElementById('cfg-wa-cta2').href = waUrl('Halo Pabrik Pakan LHL, saya ingin menanyakan info produk & kemitraan.', WA_SECONDARY);
 
-    document.getElementById('product-grid').innerHTML = PROFILE_DATA.products.map(p => `
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between gap-4 shadow-sm">
+    document.getElementById('product-grid-primary').innerHTML = PRIMARY_PRODUCTS.map(p => `
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between gap-4 shadow-sm hover:border-emerald-300 transition">
         <div class="space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">${p.badge}</span>
@@ -223,10 +286,25 @@
           <h3 class="text-lg font-extrabold text-slate-900">${p.name}</h3>
           <p class="text-xs text-slate-600 leading-relaxed">${p.desc}</p>
         </div>
-        <a href="${waUrl(`Halo Pabrik Pakan LHL, saya ingin menanyakan info & harga produk ${p.name} (${p.spec}).`)}"
+        <a href="${waUrl(`Halo Pabrik Pakan LHL, saya ingin menanyakan informasi produk ${p.name} (${p.spec}).`)}"
           target="_blank" rel="noopener"
           class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-emerald-600 text-white text-xs font-bold text-center transition">
           Tanya Produk via WhatsApp
+        </a>
+      </div>
+    `).join('');
+
+    document.getElementById('product-grid-other').innerHTML = OTHER_PRODUCTS.map(item => `
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 flex flex-col justify-between gap-4 shadow-sm hover:border-emerald-300 transition">
+        <div class="space-y-2">
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold">${item.tag}</span>
+          <h4 class="text-base font-extrabold text-slate-900">${item.name}</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">${item.desc}</p>
+        </div>
+        <a href="${waUrl(`Halo Pabrik Pakan LHL, saya ingin menanyakan informasi ketersediaan ${item.name}.`)}"
+          target="_blank" rel="noopener"
+          class="w-full py-2 rounded-xl border border-slate-300 hover:border-emerald-600 hover:bg-emerald-600 hover:text-white text-slate-800 text-xs font-bold text-center transition">
+          Hubungi Pemasaran
         </a>
       </div>
     `).join('');
